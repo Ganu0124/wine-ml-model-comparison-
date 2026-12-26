@@ -1,4 +1,3 @@
-ganu ganu ganu
 <div align="center">
 # 🍷 Comparative Analysis of Machine Learning Algorithms Using Wine Dataset
 
